@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Teacher Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Total Classes: <span id="totalClasses">0</span></h2>
+
+<h2>Present Count: <span id="presentCount">0</span></h2>
+
+<h2>Absent Count: <span id="absentCount">0</span></h2>
+
+<h2>Attendance Percentage:
+<span id="attendancePercentage">0%</span>
+</h2>
+
+<input type="text" id="studentName" placeholder="Enter Student Name">
+<button onclick="addStudent()">Add Student</button>
+
+<br><br>
+
+<table id="studentTable" border="1" align="center" cellpadding="10">
+
+<tr>
+    <th>Student</th>
+    <th>Status</th>
+    <th>Action</th>
+</tr>
+
+<tr>
+    <td>Aradhya</td>
+    <td id="status1">Not Marked</td>
+    <td>
+        <button onclick="markPresent('status1')">Present</button>
+        <button onclick="markAbsent('status1')">Absent</button>
+        <button onclick="deleteStudent(this)">Delete</button>
+    </td>
+</tr>
+
+<tr>
+    <td>Rahul</td>
+    <td id="status2">Not Marked</td>
+    <td>
+        <button onclick="markPresent('status2')">Present</button>
+        <button onclick="markAbsent('status2')">Absent</button>
+        <button onclick="deleteStudent(this)">Delete</button>
+    </td>
+</tr>
+
+<tr>
+    <td>Priya</td>
+    <td id="status3">Not Marked</td>
+    <td>
+        <button onclick="markPresent('status3')">Present</button>
+        <button onclick="markAbsent('status3')">Absent</button>
+        <button onclick="deleteStudent(this)">Delete</button>
+    </td>
+</tr>
+
+</table>
+
+<h3>Total Classes: <span id="totalClass">0</span></h3>
+<h3>Present Count: <span id="presentCount">0</span></h3>
+<h3>Attendance Percentage: <span id="percentage">0%</span></h3>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Student Dashboard</h1>
+
+<div class="login-box">
+
+<h2>Welcome Student 👋</h2>
+
+<h3>Your Today's Attendance</h3>
+
+<h2 id="attendanceStatus">Not Marked</h2>
+
+<button onclick="logout()">Logout</button>
+
+</div>
+
+<script src="script.js"></script>
+
+<script>
+
+let attendance = localStorage.getItem("attendance");
+
+if(attendance != null){
+    document.getElementById("attendanceStatus").innerHTML = attendance;
+}
+
+</script>
+
+</body>
+</html>
